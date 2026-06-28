@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "handsomeclient",
+  "version": "${version}",
+  "name": "Handsome Client",
+  "description": "A professional cosmetic, QoL, and performance Minecraft Fabric client with animated GUI, customizable HUD, and 50+ modules.",
+  "authors": [
+    "vlachmaximilian-afk"
+  ],
+  "contact": {
+    "homepage": "https://github.com/vlachmaximilian-afk/Client",
+    "sources": "https://github.com/vlachmaximilian-afk/Client"
+  },
+  "license": "MIT",
+  "icon": "assets/handsomeclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.handsomeclient.HandsomeClient"
+    ],
+    "client": [
+      "com.handsomeclient.client.HandsomeClientClient"
+    ]
+  },
+  "mixins": [
+    "handsomeclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
